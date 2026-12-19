@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+*.csv
+*.dta
+*.sav
+__pycache__/
+*.pyc
